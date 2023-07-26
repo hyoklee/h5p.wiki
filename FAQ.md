@@ -15,3 +15,7 @@ Here are some of the specific challenges that can arise when using MPI-IO:
 * Heterogeneity: MPI-IO is designed to work on a wide variety of hardware architectures, which can make it difficult to optimize for a particular platform. As a result, MPI-IO may not be as efficient as a custom I/O implementation that is specifically designed for a particular hardware platform.
 * Complexity: MPI-IO is a complex standard, which can make it difficult to use. This is especially true for applications that require simple and easy-to-use I/O.
 Despite these limitations, MPI-IO is a powerful tool that can be used to achieve high performance parallel I/O. However, it is important to be aware of the limitations of MPI-IO and to choose the right options for a particular application.
+
+# Why Does Parallel Test Use H5Fis_accessible()?
+
+https://docs.hdfgroup.org/hdf5/rfc/h5fis_accessible.pdf
