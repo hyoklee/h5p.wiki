@@ -18,4 +18,6 @@ Despite these limitations, MPI-IO is a powerful tool that can be used to achieve
 
 # Why Does Parallel Test Use H5Fis_accessible()?
 
+It returns TRUE, FALSE, and FAIL. It is a bad design.
+
 https://docs.hdfgroup.org/hdf5/rfc/h5fis_accessible.pdf
