@@ -1,0 +1,3 @@
+# FAQ
+
+* Can you build with Fortran on Windows? No.
